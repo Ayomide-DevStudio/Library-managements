@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="../css/admin_login.css">
+    <title>Admin Login</title>
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script rel="javascript" src="js/admin_login.js"> -->
+    </script>
+
+  </head>
+
+  <body>
+    <h1 id="portal">Admin Library Portal</h1>
+    <hr>
+    <button id="back_button" onclick="location.href='index.html'">Back</button>
+    <div class="login-page">
+          <div class="form">
+            <hr>
+            <h3>Admin Authentication</h3>
+            <hr>
+            <br>
+            <!-- signup -->
+            <form class="login-form" method="POST" action="../php/signup.php">
+              <input type="text" name="name" placeholder="username" id = "username" required/>
+              <input type="text" name="staff_id" placeholder="Your Staff ID" id = "staff_id" required/>
+              <input type="password" name="password" placeholder="password" id = "password" required/>
+              <input type="email" name="email" placeholder="email address" id = "email" required/>
+              <button id="register_new">SIGNUP</button>
+              <p class="message">Already registered? <a href="admin_login.html">Login</a></p>
+            </form>
+
+       
+    </div>
+
+
+<!-- The core Firebase JS SDK is always required and must be listed first -->
+  <!-- <script src="https://www.gstatic.com/firebasejs/6.0.2/firebase-app.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/6.0.2/firebase-firestore.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/6.0.2/firebase-auth.js"></script> -->
+
+</body>
+</html>

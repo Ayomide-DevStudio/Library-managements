@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="../css/admin_login.css">
+    <title>Admin Login</title>
+    <script src="../js/admin_login.js" defer></script>
+  </head>
+
+  <body>
+    <h1 id="portal">Admin Library Portal</h1>
+    <hr>
+    <button id="back_button" onclick="location.href='index.html'">Back</button>
+    <div class="login-page">
+      <div class="form">
+        <hr>
+        <h3>Admin Authentication</h3>
+        <hr>
+        <br>
+
+        <!-- login  -->
+        <form class="login-form" method="POST" action="../php/login.php">
+          <input type="text" placeholder="Username" name="name" id="username" required/>
+          <input type="password" placeholder="Password" name="password" id="password" required/>
+          <button type="submit" id="submit_data">Login</button>
+          <p class="message">Not registered? <a href="admin_signup.html">Create an account</a></p>
+          <p class="message">Having problem logging in? <a href="../php/force.php">Reset account</a></p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

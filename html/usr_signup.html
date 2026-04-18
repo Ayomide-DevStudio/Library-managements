@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="../css/admin_login.css">
+    <title>Student Login</title>
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script rel="javascript" src="js/admin_login.js"> -->
+    </script>
+
+  </head>
+
+  <body>
+    <h1 id="portal">Student Library Portal</h1>
+    <hr>
+    <button id="back_button" onclick="location.href='index.html'">Back</button>
+    <div class="login-page">
+          <div class="form">
+            <hr>
+            <h3>Student Authentication</h3>
+            <hr>
+            <br>
+            <!-- signup -->
+            <form class="login-form" method="POST" action="../php/user/signup.php">
+              <input type="text" name="name" placeholder="username" id = "username" required/>
+              <input type="text" name="student_id" placeholder="Your Student ID" id = "staff_id" required/>
+              <input type="password" name="password" placeholder="password" id = "password" required/>
+              <input type="email" name="email" placeholder="email address" id = "email" required/>
+              <button type="submit">Signup</button>
+              <p class="message">Already registered? <a href="usr_login.html">Login</a></p>
+            </form>
+
+       
+    </div>
+
+
+
+
+</body>
+</html>

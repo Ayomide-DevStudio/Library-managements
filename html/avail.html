@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Books</title>
+    <link rel="stylesheet" href="../css/books.css">
+    <script src="../js/avail.js" defer></script>
+    <style>
+        body.loading {
+            visibility: hidden;
+        }
+    </style>
+</head>
+<body>
+
+    <marquee id="log">Available Books</marquee>
+    <div>
+        <button class="BUTTON" id="log_button" onclick="location.href='admin_portal.html'">Back</button>
+      </div>
+
+    <!-- Book grid to display the books -->
+    <div id="books-grid" class="books-grid"></div>
+
+    <!-- Iframe to load the PHP page -->
+    <iframe id="phpFrame" src="../php/if_login.php" style="display: none;"></iframe>
+    <!-- <iframe id="phpFrame" src="../php/avail.php" ></iframe> -->
+
+    
+</body>
+</html>
